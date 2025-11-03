@@ -1,0 +1,1 @@
+# linguistics-scam-detector
